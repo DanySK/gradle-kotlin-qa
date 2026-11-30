@@ -1,6 +1,6 @@
 [versions]
 cpd-gradle = "3.5"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 dokka = "2.3.0"
 jacoco = "0.8.16"
 konf = "1.1.2"
