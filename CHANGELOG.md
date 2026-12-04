@@ -1,3 +1,10 @@
+## [1.12.2](https://github.com/DanySK/gradle-kotlin-qa/compare/1.12.1...1.12.2) (2026-12-04)
+
+### Dependency updates
+
+* **core-deps:** update dependency org.jetbrains.kotlin.jvm to v2.5.0 ([#1565](https://github.com/DanySK/gradle-kotlin-qa/issues/1565)) ([151f604](https://github.com/DanySK/gradle-kotlin-qa/commit/151f6040282441b45edb078e85aa0c7c30ff1726))
+* **deps:** update dependency dev.detekt:detekt-gradle-plugin to v2.0.0-alpha.7 ([#1562](https://github.com/DanySK/gradle-kotlin-qa/issues/1562)) ([ce4d1de](https://github.com/DanySK/gradle-kotlin-qa/commit/ce4d1deb6ec58a829df78e733110d24d7f88f1f3))
+
 ## [1.12.1](https://github.com/DanySK/gradle-kotlin-qa/compare/1.12.0...1.12.1) (2026-11-28)
 
 ### Dependency updates
