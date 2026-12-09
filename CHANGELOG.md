@@ -1,3 +1,22 @@
+## [1.13.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.12.2...1.13.0) (2026-12-09)
+
+### Dependency updates
+
+* **api-deps:** update dependency org.jlleitschuh.gradle:ktlint-gradle to v15 ([#1570](https://github.com/DanySK/gradle-kotlin-qa/issues/1570)) ([2f8d607](https://github.com/DanySK/gradle-kotlin-qa/commit/2f8d607f95f82132b67cd2507a0c1e8cb4622a5f))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.161 ([#1569](https://github.com/DanySK/gradle-kotlin-qa/issues/1569)) ([edda2f6](https://github.com/DanySK/gradle-kotlin-qa/commit/edda2f6e0a16d675cce1d200affb0e467ee225b8))
+* **deps:** update node.js to 26.14 ([#1566](https://github.com/DanySK/gradle-kotlin-qa/issues/1566)) ([ec8928e](https://github.com/DanySK/gradle-kotlin-qa/commit/ec8928e140222a22497d81bb254d33321745ba23))
+* **deps:** update plugin com.gradle.develocity to v4.6.2 ([#1571](https://github.com/DanySK/gradle-kotlin-qa/issues/1571)) ([714e0ba](https://github.com/DanySK/gradle-kotlin-qa/commit/714e0ba146a0585c84384dfc7e3d3ac88f63a3de))
+* **deps:** update plugin multijvmtesting to v4.5.15 ([#1572](https://github.com/DanySK/gradle-kotlin-qa/issues/1572)) ([60bd1dd](https://github.com/DanySK/gradle-kotlin-qa/commit/60bd1ddd29e7dc064ec2f2fb50055e6bd182f4ba))
+* **deps:** update plugin publishoncentral to v9.3.4 ([#1563](https://github.com/DanySK/gradle-kotlin-qa/issues/1563)) ([3fa3377](https://github.com/DanySK/gradle-kotlin-qa/commit/3fa33778576d4342a1b0159b78037797ce2e6622))
+
+### Documentation
+
+* **deps:** update dependency org.jetbrains.dokka to v2.3.1 ([#1573](https://github.com/DanySK/gradle-kotlin-qa/issues/1573)) ([349852f](https://github.com/DanySK/gradle-kotlin-qa/commit/349852f45191561a3688cf3f827140b8c61012d6))
+
+### Build and continuous integration
+
+* **deps:** update actions/setup-node action to v7.2.0 ([#1567](https://github.com/DanySK/gradle-kotlin-qa/issues/1567)) ([b9372df](https://github.com/DanySK/gradle-kotlin-qa/commit/b9372df51dd12b07d7bed1ebf9afbf61bdbc114d))
+
 ## [1.12.2](https://github.com/DanySK/gradle-kotlin-qa/compare/1.12.1...1.12.2) (2026-12-04)
 
 ### Dependency updates
