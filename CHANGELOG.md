@@ -1,3 +1,10 @@
+## [1.14.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.13.1...1.14.0) (2026-12-10)
+
+### Dependency updates
+
+* **api-deps:** update dependency org.jlleitschuh.gradle:ktlint-gradle to v15.0.1 ([#1577](https://github.com/DanySK/gradle-kotlin-qa/issues/1577)) ([80550a9](https://github.com/DanySK/gradle-kotlin-qa/commit/80550a91fecc962bb651b0198efae364e4fc20f5))
+* **deps:** update plugin multijvmtesting to v4.5.16 ([#1580](https://github.com/DanySK/gradle-kotlin-qa/issues/1580)) ([0c55552](https://github.com/DanySK/gradle-kotlin-qa/commit/0c555521de22ec03ce670f5e618bfe7535586ffc))
+
 ## [1.13.1](https://github.com/DanySK/gradle-kotlin-qa/compare/1.13.0...1.13.1) (2026-12-10)
 
 ### Dependency updates
