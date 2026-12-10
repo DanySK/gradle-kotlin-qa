@@ -1,3 +1,11 @@
+## [1.13.1](https://github.com/DanySK/gradle-kotlin-qa/compare/1.13.0...1.13.1) (2026-12-10)
+
+### Dependency updates
+
+* **core-deps:** update gradle to v9.9.4 ([#1578](https://github.com/DanySK/gradle-kotlin-qa/issues/1578)) ([f0794c1](https://github.com/DanySK/gradle-kotlin-qa/commit/f0794c126965877b425fd0d64c6d07d1c7cb5c32))
+* **deps:** update node.js to 26.15 ([#1576](https://github.com/DanySK/gradle-kotlin-qa/issues/1576)) ([277ed03](https://github.com/DanySK/gradle-kotlin-qa/commit/277ed03a24f47cda5c2cf0fd1c0f27f86b5ea4f3))
+* **deps:** update plugin publishoncentral to v9.3.5 ([#1574](https://github.com/DanySK/gradle-kotlin-qa/issues/1574)) ([e2c947a](https://github.com/DanySK/gradle-kotlin-qa/commit/e2c947a3d47c838b7d5a57a66e51863ce9fcd086))
+
 ## [1.13.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.12.2...1.13.0) (2026-12-09)
 
 ### Dependency updates
