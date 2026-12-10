@@ -7,7 +7,7 @@ konf = "1.1.2"
 kotlin = "2.5.0"
 kotest = "6.2.7"
 ktlint = "1.8.0"
-ktlint-plugin = "15.0.0"
+ktlint-plugin = "15.0.1"
 pmd = "7.30.0"
 
 [libraries]
