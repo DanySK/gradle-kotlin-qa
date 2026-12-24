@@ -17,7 +17,7 @@ jobs:
     steps:
       - name: Checkout
         uses: DanySK/action-checkout@e9de212326294d8149a4bd74c85db6c6bc2b6da3 # 0.2.31
-      - uses: DanySK/build-check-deploy-gradle-action@883aa385deaf30cd2010aa48ac03325d98e84f8e # 4.0.53
+      - uses: DanySK/build-check-deploy-gradle-action@3172448c901458b160013a3370c48ff84ba14bec # 4.0.54
         with:
           # Dry-deployment
           retries-on-failure: 5
@@ -62,7 +62,7 @@ jobs:
         uses: actions/setup-node@v7.2.0
         with:
           node-version-file: package.json
-      - uses: DanySK/build-check-deploy-gradle-action@883aa385deaf30cd2010aa48ac03325d98e84f8e # 4.0.53
+      - uses: DanySK/build-check-deploy-gradle-action@3172448c901458b160013a3370c48ff84ba14bec # 4.0.54
         with:
           build-command: true
           check-command: true
