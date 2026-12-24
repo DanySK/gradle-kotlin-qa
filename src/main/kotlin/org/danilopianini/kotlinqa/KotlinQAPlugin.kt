@@ -100,7 +100,7 @@ open class KotlinQAPlugin : Plugin<Project> {
                 toolVersion = versions.forLibrary("pmd")
             }
             val cpdKotlinCheck = project.tasks.register<Cpd>("cpdKotlinCheck") {
-                language = "kotlin"
+                language.set("kotlin")
                 source = project.extensions.findByType<KotlinProjectExtension>()
                     ?.sourceSets
                     ?.flatMap { it.kotlin }
@@ -111,7 +111,7 @@ open class KotlinQAPlugin : Plugin<Project> {
                         }
                     }?.fold(project.files().asFileTree, FileTree::plus)
                     ?: project.files().asFileTree
-                minimumTokenCount = DEFAULT_CPD_TOKENS_FOR_KOTLIN
+                minimumTokenCount.set(DEFAULT_CPD_TOKENS_FOR_KOTLIN)
                 ignoreFailures = false
             }
             // Disable the default cpdCheck to prevent conflict or double execution
