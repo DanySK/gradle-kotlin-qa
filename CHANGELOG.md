@@ -1,3 +1,22 @@
+## [1.15.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.14.0...1.15.0) (2026-12-24)
+
+### Dependency updates
+
+* **api-deps:** update dependency de.aaschmid:gradle-cpd-plugin to v4 ([c526d81](https://github.com/DanySK/gradle-kotlin-qa/commit/c526d81b7b94003b88271554986d33bee344bfe6))
+* **deps:** update dependency dev.detekt:detekt-gradle-plugin to v2.0.0-alpha.8 ([#1581](https://github.com/DanySK/gradle-kotlin-qa/issues/1581)) ([6142913](https://github.com/DanySK/gradle-kotlin-qa/commit/61429133733de78b071306dd699d460d5ce234b4))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.162 ([#1582](https://github.com/DanySK/gradle-kotlin-qa/issues/1582)) ([3a4788a](https://github.com/DanySK/gradle-kotlin-qa/commit/3a4788aa52411ce64fe73bd231c46787181246ae))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.163 ([#1583](https://github.com/DanySK/gradle-kotlin-qa/issues/1583)) ([bb07e9d](https://github.com/DanySK/gradle-kotlin-qa/commit/bb07e9da28223c2c0ff371bc037fdf325dc27bd1))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.166 ([#1586](https://github.com/DanySK/gradle-kotlin-qa/issues/1586)) ([4863fe8](https://github.com/DanySK/gradle-kotlin-qa/commit/4863fe871b153abdb70924328a83bef849030852))
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.167 ([#1587](https://github.com/DanySK/gradle-kotlin-qa/issues/1587)) ([e9eecd7](https://github.com/DanySK/gradle-kotlin-qa/commit/e9eecd71c8db6bc96ffe5f6012d313a06e5fb9d6))
+* **deps:** update kotest to v6.3.0 ([#1584](https://github.com/DanySK/gradle-kotlin-qa/issues/1584)) ([54ced53](https://github.com/DanySK/gradle-kotlin-qa/commit/54ced53a11851dd2ac2fb04c8d8c88fdf7c3c122))
+* **deps:** update plugin publishoncentral to v9.3.6 ([#1579](https://github.com/DanySK/gradle-kotlin-qa/issues/1579)) ([44823fe](https://github.com/DanySK/gradle-kotlin-qa/commit/44823feaa8b6ea223a1d9264b95c52e2bbf15207))
+* **deps:** update plugin publishoncentral to v9.4.0 ([#1585](https://github.com/DanySK/gradle-kotlin-qa/issues/1585)) ([529f705](https://github.com/DanySK/gradle-kotlin-qa/commit/529f705c3c389a0096a2cfdc0806cb2285816f4e))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.53 ([#1588](https://github.com/DanySK/gradle-kotlin-qa/issues/1588)) ([af396d5](https://github.com/DanySK/gradle-kotlin-qa/commit/af396d520c333a510a0128e6bd363d32cfeb2041))
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.0.54 ([#1589](https://github.com/DanySK/gradle-kotlin-qa/issues/1589)) ([563ba6a](https://github.com/DanySK/gradle-kotlin-qa/commit/563ba6a9c6bde0ce1953678627de7563467f6874))
+
 ## [1.14.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.13.1...1.14.0) (2026-12-10)
 
 ### Dependency updates
