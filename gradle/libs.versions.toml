@@ -6,7 +6,7 @@ jacoco = "0.8.16"
 konf = "1.1.2"
 kotlin = "2.5.0"
 kotest = "6.3.0"
-ktlint = "2.0.0-ALPHA-4"
+ktlint = "2.0.0"
 ktlint-plugin = "15.0.1"
 pmd = "7.30.0"
 
