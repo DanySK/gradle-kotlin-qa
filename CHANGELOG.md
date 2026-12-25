@@ -1,3 +1,13 @@
+## [1.16.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.15.0...1.16.0) (2026-12-25)
+
+### Dependency updates
+
+* **api-deps:** update ktlint version and module reference ([#1568](https://github.com/DanySK/gradle-kotlin-qa/issues/1568)) ([7e3408a](https://github.com/DanySK/gradle-kotlin-qa/commit/7e3408aff7e56ccbd4fd8de96a09be468f781039))
+
+### Build and continuous integration
+
+* **deps:** update danysk/build-check-deploy-gradle-action action to v4.1.0 ([#1590](https://github.com/DanySK/gradle-kotlin-qa/issues/1590)) ([b8ee4e4](https://github.com/DanySK/gradle-kotlin-qa/commit/b8ee4e43ddde14dde3477c18b85b6d9e4bfd8e3a))
+
 ## [1.15.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.14.0...1.15.0) (2026-12-24)
 
 ### Dependency updates
