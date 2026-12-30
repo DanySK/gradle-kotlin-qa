@@ -1,3 +1,17 @@
+## [1.16.1](https://github.com/DanySK/gradle-kotlin-qa/compare/1.16.0...1.16.1) (2026-12-30)
+
+### Dependency updates
+
+* **deps:** update dependency semantic-release-preconfigured-conventional-commits to v1.1.168 ([#1591](https://github.com/DanySK/gradle-kotlin-qa/issues/1591)) ([0620fb7](https://github.com/DanySK/gradle-kotlin-qa/commit/0620fb74bb3c2a308d91f2b168b10c2025099568))
+
+### Bug Fixes
+
+* **release:** use tag names that comply with the Gradle Plugin Portal rules ([3cc0e8a](https://github.com/DanySK/gradle-kotlin-qa/commit/3cc0e8accb99c2826df7e7c81bf982eb84b73683))
+
+### Build and continuous integration
+
+* use ubuntu-slim to run dispatch and success jobs ([d12f328](https://github.com/DanySK/gradle-kotlin-qa/commit/d12f3289e506c5a6770821dcbcf70619f5f5ce89))
+
 ## [1.16.0](https://github.com/DanySK/gradle-kotlin-qa/compare/1.15.0...1.16.0) (2026-12-25)
 
 ### Dependency updates
